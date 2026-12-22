@@ -1,0 +1,3 @@
+name,host,method,port,checked_at,status,latency,detail
+Local standby service,127.0.0.1,TCP,65530,2026-12-22T13:27:48+00:00,Offline,,ConnectionRefusedError
+Local dashboard,127.0.0.1,TCP,8000,2026-12-22T13:27:48+00:00,Online,0.51,TCP connection established

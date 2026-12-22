@@ -1,0 +1,1 @@
+Browser automation unavailable: Chromium executable was missing in this environment; no browser screenshot or visual interaction results are claimed. HTTP API behavior was verified.

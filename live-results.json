@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "name": "Local dashboard",
+    "host": "127.0.0.1",
+    "method": "TCP",
+    "port": 8000,
+    "status": "Online",
+    "latency": 0.51,
+    "checked_at": "2026-12-22T13:27:48+00:00",
+    "detail": "TCP connection established"
+  },
+  {
+    "id": 2,
+    "name": "Local standby service",
+    "host": "127.0.0.1",
+    "method": "TCP",
+    "port": 65530,
+    "status": "Offline",
+    "latency": null,
+    "checked_at": "2026-12-22T13:27:48+00:00",
+    "detail": "ConnectionRefusedError"
+  }
+]

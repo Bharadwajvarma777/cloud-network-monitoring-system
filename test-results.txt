@@ -1,0 +1,22 @@
+test_api (test_monitor.MonitorTests.test_api) ... 127.0.0.1 - - [22/Dec/2026 13:27:17] "GET /api/state HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 13:27:17] "POST /api/check HTTP/1.1" 403 -
+127.0.0.1 - - [22/Dec/2026 13:27:17] "POST /api/devices HTTP/1.1" 201 -
+127.0.0.1 - - [22/Dec/2026 13:27:17] "POST /api/check HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 13:27:18] "GET /api/state HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 13:27:18] "GET /api/report HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 13:27:18] "POST /api/remove HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 13:27:18] "GET /api/state HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 13:27:18] "GET / HTTP/1.1" 200 -
+ok
+test_csv_header_and_formula (test_monitor.MonitorTests.test_csv_header_and_formula) ... ok
+test_icmp_unavailable (test_monitor.MonitorTests.test_icmp_unavailable) ... ok
+test_invalid_ip (test_monitor.MonitorTests.test_invalid_ip) ... ok
+test_invalid_port (test_monitor.MonitorTests.test_invalid_port) ... ok
+test_persistence_and_delete (test_monitor.MonitorTests.test_persistence_and_delete) ... ok
+test_tcp_open_and_closed (test_monitor.MonitorTests.test_tcp_open_and_closed) ... ok
+test_valid_ipv4 (test_monitor.MonitorTests.test_valid_ipv4) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.740s
+
+OK
